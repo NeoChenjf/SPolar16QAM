@@ -548,3 +548,9 @@ Rule reflection: no new durable rule
 用户已确认[单载波 BEC loop](../学习文档/单载波BEC极化码信息估计-loop/loop设计.md)完整设计。[进度表](../学习文档/单载波BEC极化码信息估计-loop/进度表.md)与[下一步](../学习文档/单载波BEC极化码信息估计-loop/next_plan.md)已追加快照并核对链接。U01、U02、U03 均待开始，现有记录为设计交付。
 
 Rule reflection: no new durable rule
+
+### 2026-12-07 U01 对账
+
+六组真 BEC 精确枚举与递推一致。十二个逐位独立对照点上，硬判决、软信息、Bhattacharyya 三种映射对真实前缀 SC 的绝对误差均值分别为 0.01715、0.01448、0.04637。每个独立 SNR 点 4096 帧，证据限于无整形二元小码长。已开始 U02。数据、图和误差传播案例见 [U01 结果](../16QAM_Polar/v2/results/20261207_164236_bec_u01_development/README.md)。
+
+Rule reflection: added/updated [workbook/mandatory-rules.md](../workbook/mandatory-rules.md) because confirmed research loops now start directly and reconcile deliverables before Git synchronization.
