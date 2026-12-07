@@ -536,3 +536,15 @@ Revision metadata: revision_id=p2_a34a6d110af5_20261024; current_status=current;
 - [P2正式实验预算与执行顺序.md](../学习文档/多载波OFDM瑞利信道-loop/机制对照与P2/P2正式实验预算与执行顺序.md)
 
 Revision metadata: revision_id=learning_relocation_ef46896787_20261025; current_status=current; supersedes=[p2_a34a6d110af5_20261024].
+
+## 2026-12-07 单载波 BEC 信息估计旁支设计
+
+新增[独立 loop](../学习文档/单载波BEC极化码信息估计-loop/loop设计.md)，由真 BEC 与无整形二元 AWGN、整形二元 AWGN、均匀与整形 16QAM 三个单元依次推进。用户已确认以单载波为边界，以实际 SC Goodput 排序为主，前缀正确的逐位错误率和实际 BER 用于解释。设计采用阶段 A 既有链路和功率口径记录约定，预设独立配对评价、速率基线及未决候选的报告方式。完整设计待用户确认。本次验证为设计、公式和本地链接检查，实验结果目录待执行批次生成。
+
+Rule reflection: no new durable rule
+
+### 2026-12-07 设计确认
+
+用户已确认[单载波 BEC loop](../学习文档/单载波BEC极化码信息估计-loop/loop设计.md)完整设计。[进度表](../学习文档/单载波BEC极化码信息估计-loop/进度表.md)与[下一步](../学习文档/单载波BEC极化码信息估计-loop/next_plan.md)已追加快照并核对链接。U01、U02、U03 均待开始，现有记录为设计交付。
+
+Rule reflection: no new durable rule
