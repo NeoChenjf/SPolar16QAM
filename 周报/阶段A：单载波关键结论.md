@@ -560,3 +560,9 @@ Rule reflection: added/updated [workbook/mandatory-rules.md](../workbook/mandato
 以固定结构诊断和既有源熵分区完成二元整形小码长对照。固定分区的三个 p 档映射相同。源熵分区的三个实际平均 P(1) 分别为 0.1875、0.39453、0.5，强整形档含确定位置，引发条件熵比未定义。两批合计 27648 case-帧。数据和图见 [U02 结果](../16QAM_Polar/v2/results/20261207_164643_bec_u02_partition/README.md)。Git 远端推送经自动审批拒绝，继续保留本地提交。
 
 Rule reflection: no new durable rule
+
+### 2026-12-07 U03 最终对账
+
+四候选、三 SNR、每配置 2048 独立配对帧共 24576 case-帧。18 个实际 SC 可辨候选对，BEC 与叶节点均值均正确 3 对、拒绝 15 对。固定 K/I 的候选确有实测差异，落在拒绝域。三单元已做完，结果限单载波小码长，未观察到该 BEC 近似给出额外排序能力。见[结果及计时](../16QAM_Polar/v2/results/20261207_165027_bec_u03_holdout/README.md)和[进度对账](../学习文档/单载波BEC极化码信息估计-loop/进度表.md)。远端推送待解决自动审批限制。
+
+Rule reflection: no new durable rule
