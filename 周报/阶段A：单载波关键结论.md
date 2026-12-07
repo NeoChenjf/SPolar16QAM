@@ -554,3 +554,9 @@ Rule reflection: no new durable rule
 六组真 BEC 精确枚举与递推一致。十二个逐位独立对照点上，硬判决、软信息、Bhattacharyya 三种映射对真实前缀 SC 的绝对误差均值分别为 0.01715、0.01448、0.04637。每个独立 SNR 点 4096 帧，证据限于无整形二元小码长。已开始 U02。数据、图和误差传播案例见 [U01 结果](../16QAM_Polar/v2/results/20261207_164236_bec_u01_development/README.md)。
 
 Rule reflection: added/updated [workbook/mandatory-rules.md](../workbook/mandatory-rules.md) because confirmed research loops now start directly and reconcile deliverables before Git synchronization.
+
+### 2026-12-07 U02 对账
+
+以固定结构诊断和既有源熵分区完成二元整形小码长对照。固定分区的三个 p 档映射相同。源熵分区的三个实际平均 P(1) 分别为 0.1875、0.39453、0.5，强整形档含确定位置，引发条件熵比未定义。两批合计 27648 case-帧。数据和图见 [U02 结果](../16QAM_Polar/v2/results/20261207_164643_bec_u02_partition/README.md)。Git 远端推送经自动审批拒绝，继续保留本地提交。
+
+Rule reflection: no new durable rule
